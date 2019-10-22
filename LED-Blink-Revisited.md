@@ -1,4 +1,9 @@
-Code:
+# **Description:**
+For this tiny project I made an LED blink. It helped me remember coding from last year.
+
+
+
+# **Code:**
 
 int led = 9;         
 
@@ -55,3 +60,5 @@ void loop() {
 
 }
 
+# **Reflection:**
+This project was challenging due to me being rusty. But after I remembered stuff from last year it went smoothly.
