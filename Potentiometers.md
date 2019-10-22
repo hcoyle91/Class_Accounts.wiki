@@ -4,7 +4,7 @@ For this small project, used a potentiometer to determine the brightness of an L
 # **Picture/Video**
 
 
-# **Code: **
+# **Code:**
 
 #include <LCD_HD44780.h>
 
