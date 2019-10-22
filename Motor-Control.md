@@ -41,3 +41,6 @@ void loop() {
 
 }                                          
 
+# **Reflection**
+
+Controlling the motor was challenging. The wiring tripped me up. I didn't understand the diode when I started to wire which led to me doing it wrong. After help from the teacher and some research the project was complete. 
