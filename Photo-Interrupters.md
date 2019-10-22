@@ -42,7 +42,8 @@ void blink() {
 
 }
 
-
+# **Reflection:**
+This project was simple. I had a few minor errors in my code and my wiring. But for the most part in went smoothly.
 
 
 
