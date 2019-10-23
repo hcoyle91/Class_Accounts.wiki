@@ -2,7 +2,7 @@
 For this small project, my goal was to control the speed of a motor using a potentiometer. My final project showed that when I turned the  potentiometer towards the right, the motor spun faster. And when I spun the potentiometer to the left, the motor spun far slower.
 
  # **Wiring/Video**
-![vid](https://www.youtube.com/watch?v=CYTWTmqcXOA)
+
 [Motor Video](https://www.youtube.com/watch?v=CYTWTmqcXOA)
 # **Code:**
 
