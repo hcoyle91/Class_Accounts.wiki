@@ -3,7 +3,7 @@ For this small project, my goal was to control the speed of a motor using a pote
 
  # **Wiring/Video**
 
-
+[Motor Video](https://www.youtube.com/watch?v=CYTWTmqcXOA)
 # **Code:**
 
 int potPin = 0;
